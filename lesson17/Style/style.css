@@ -1,0 +1,81 @@
+:root{
+  --primary-color:#06206a;
+  --secondary-color:#fff;
+  --padding:20px;
+}
+
+h1{
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: var(--padding);
+}
+
+p{
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: var(--padding);
+}
+/* -webkit- and -moz- */
+#example-one{
+  margin: 10px;
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  background: yellow;
+}
+#example-two{
+  margin: 10px;
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  border: 3px solid yellow;
+}
+
+#example-three{
+  margin: 10px;
+  width: 150px;
+  height: 150px;
+  border-radius: 5px 60px 5px;
+  background: blue;
+}
+#example-four{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    background: yellow;
+    border-radius: 10px/30px;
+}
+#example-five{
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    border-width: 25px;
+    border-style: solid;
+    border-image: url(../foto/4k-tech-twtykjtj0sv4hi62.jpg) 25 25 round;
+}
+
+#example-six{
+    width: 300px;
+    height: 200px;
+    border: 2px solid black;
+    background: 
+    url(../foto/4k-tech-twtykjtj0sv4hi62.jpg)no-repeat center /120px 120px,
+    url(../foto/hammer-wooden-hammer-tool-LxMZbiem_t\ \(1\).jpg)repeat
+    ;
+}
+/* .box{
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    box-shadow: 10px 10px 10px 0px, gray;
+} */
+ 
+.box{
+    margin-left: 200px;
+    margin-top: 30px;
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+    box-shadow: -20px 0px 5px 0px gray ;
+    box-shadow: inset 0px 0px 10px black;
+}
